@@ -1,0 +1,234 @@
+/* Company */
+.company{
+    padding: 0 78px;
+}
+
+.company__info{
+    max-width: 991px;
+    margin-bottom: 64px;
+}
+.company__content{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-bottom: 48px;
+    gap: 40px;
+}
+.company__text{
+    font-size: 19.7px;
+    line-height: 29.53px;
+    letter-spacing: 0;
+}
+.company__text:first-child{
+    max-width: 866px;
+    margin-bottom: 16px;
+}
+.company__text:last-child{
+    max-width: 959px;
+}
+
+.company__content-item:last-child{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+.company__images .swiper-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.mySwiperCompany {
+    width: 100%;
+}
+
+.mySwiperCompany .swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 872px;
+    width: 100%;
+}
+
+.company-img {
+    width: 100%;
+}
+
+.company-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 1400px) {
+    .company__content{
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-bottom: 24px;
+        gap: 24px;
+    }    
+    .company__text:first-child{
+        margin-bottom: 10px;
+    }
+    .company__info{
+        margin-bottom: 16px;
+    }
+    .company__content-item:last-child{
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 1386px) {
+    .company{
+        padding: 0 24px;
+    }
+}
+@media (max-width: 1023px) {
+    .mySwiperCompany .swiper-slide{
+        max-width: unset;
+    }
+    .company__images .swiper-wrapper{
+        gap: 0;
+    }
+    .mySwiperCompany .swiper-pagination{
+        display: block;
+        top: 0;
+    }
+}
+
+@media (max-width: 550px) {
+    .company__text{
+        font-size: 14px;
+        line-height: 100%;
+    }
+    .company__content {
+        align-items: center;
+    }
+    .company__content-item:last-child{
+        flex-direction: column-reverse;
+        width: 100%;
+        align-items: center;
+    }
+    .company__content-item:last-child .about__stat{
+        width: 100%;
+    }
+}
+/* Company */
+
+
+/* Advantages */
+.advantages__info{
+    padding-left: 78px;
+    margin-bottom: 64px;
+}
+.advantages__info h2{
+    max-width: 758px;
+}
+.mySwiperAdvantages {
+    width: 100%;
+    overflow: hidden;
+}
+.advantages__item{
+    
+    width: 100%;
+    height: 464px;
+    border: 1px solid #E4E4E4;
+    padding: 40px 78px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 42px;
+}
+.advantages__text h4{
+    font-weight: 500;
+    font-size: 26.3px;
+    line-height: 39.38px;
+    letter-spacing: 0;
+    margin-bottom: 24px;
+}
+.advantages__text p{
+    font-weight: 400;
+    font-size: 19.7px;
+    line-height: 29.53px;
+    letter-spacing: 0;
+}
+.advantages-nav{
+    position: absolute;
+    top: 46px;
+    right: 78px;
+}
+.mySwiperAdvantages .swiper-slide{
+    max-width: 641px;
+    
+}
+
+@media (max-width: 1519px) {
+    .mySwiperAdvantages .swiper-slide{
+        max-width: unset;
+        
+    }
+
+}
+@media (max-width: 1532px) {
+    .advantages__item{
+        padding: 40px 24px 24px;
+    }
+}
+@media (max-width: 1386px) {
+    .advantages__info{
+        padding-left: 0px;
+    }
+    .advantages__item{
+        padding: 16px 16px 24px;
+    }
+    .mySwiperAdvantages{
+        padding: 0 24px;
+    }
+}
+@media (max-width: 1019px) {
+    .advantages-nav{
+        left: 24px;
+        top: 125px;
+    }
+    .advantages__info{
+        margin-bottom: 70px;
+    }
+}
+@media (max-width: 819px) {
+    .mySwiperAdvantages .swiper-pagination{
+        display: block;
+        margin-top: 30px;
+    }
+    .advantages-nav{
+        display: none;
+    }
+    .advantages__info{
+        margin-bottom: 24px;
+    }
+}
+@media (max-width: 550px) {
+    .advantages__item{
+        height: 253px;
+        gap: 30px;
+    }
+    .advantages__item img{
+        height: 77px;
+        object-fit: contain;
+    }
+    .advantages__text h4{
+        margin-bottom: 10px;
+        font-size: 16px;
+        line-height: 100%;
+    }
+    .advantages__text p{
+        font-size: 14px;
+        line-height: 100%;
+    }
+}
+/* Advantages */
